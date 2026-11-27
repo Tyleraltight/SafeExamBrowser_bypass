@@ -1,4 +1,4 @@
-﻿# Python
+# Python
 __pycache__/
 *.pyc
 *.pyo
@@ -63,4 +63,7 @@ patch_monitor.cs
 Thumbs.db
 Desktop.ini
 SEB_3.10.1.864_SetupBundle.exe
+
+# Video production workspace
+promo/
 
